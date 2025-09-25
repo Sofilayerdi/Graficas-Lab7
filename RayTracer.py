@@ -59,7 +59,7 @@ rend.scene.append(Triangle(A = [-1.2, 0.5, -7.8], B = [0, 2, -7.8], C = [1.2, 0.
 
 
 rend.lights.append(AmbientLight(intensity=0.3))
-rend.lights.append(DirectionalLight(direction=[1, -1, -1], intensity=0.4, color=[1, 1, 1])
+rend.lights.append(DirectionalLight(direction=[1, -1, -1], intensity=0.4, color=[1, 1, 1]))
 rend.lights.append(PointLight(position=[0, 2, -4], intensity=1.5))
 rend.lights.append(PointLight(position=[-2, 1, -3], intensity=0.8))
 
@@ -112,4 +112,5 @@ while isRunning:
 
 
 GenerateBMP("output.bmp", width, height, 3, rend.frameBuffer)
+
 pygame.quit()
